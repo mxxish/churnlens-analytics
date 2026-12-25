@@ -1,0 +1,67 @@
+{
+  "eda": {
+    "row_count": 2000,
+    "churn_rate": 0.4155,
+    "total_mrr_usd": 533392.92,
+    "churned_mrr_usd": 197115.4,
+    "by_plan": [
+      {
+        "plan": "starter",
+        "customers": 968,
+        "churn_rate": 0.4628,
+        "avg_mrr": 54.23
+      },
+      {
+        "plan": "growth",
+        "customers": 697,
+        "churn_rate": 0.3816,
+        "avg_mrr": 219.25
+      },
+      {
+        "plan": "enterprise",
+        "customers": 335,
+        "churn_rate": 0.3493,
+        "avg_mrr": 979.33
+      }
+    ],
+    "by_billing": [
+      {
+        "billing_cycle": "annual",
+        "customers": 726,
+        "churn_rate": 0.3306
+      },
+      {
+        "billing_cycle": "monthly",
+        "customers": 1274,
+        "churn_rate": 0.4639
+      }
+    ]
+  },
+  "best_model": "LogisticRegression",
+  "metrics": [
+    {
+      "model": "LogisticRegression",
+      "cv_roc_auc": 0.7785,
+      "test_roc_auc": 0.7928,
+      "test_pr_auc": 0.7282,
+      "test_f1": 0.6546,
+      "brier_score": 0.1819
+    },
+    {
+      "model": "RandomForest",
+      "cv_roc_auc": 0.7523,
+      "test_roc_auc": 0.7652,
+      "test_pr_auc": 0.6683,
+      "test_f1": 0.564,
+      "brier_score": 0.2
+    },
+    {
+      "model": "GradientBoosting",
+      "cv_roc_auc": 0.7497,
+      "test_roc_auc": 0.7496,
+      "test_pr_auc": 0.6507,
+      "test_f1": 0.5801,
+      "brier_score": 0.2007
+    }
+  ]
+}
